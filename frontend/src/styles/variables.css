@@ -1,0 +1,61 @@
+:root {
+  /* 浅色模式变量 */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f7fa;
+  --bg-tertiary: #ebeef5;
+  --bg-sidebar: #303133;
+  --bg-header: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-header: #f5f7fa;
+  --text-primary: #303133;
+  --text-secondary: #606266;
+  --text-tertiary: #909399;
+  --sidebar-text: #ffffff;
+  --border-color: #ebeef5;
+  --primary-color: #409eff;
+  --primary-hover: #66b1ff;
+  --success-color: #67c23a;
+  --warning-color: #e6a23c;
+  --danger-color: #f56c6c;
+  --info-color: #909399;
+
+  /* 过渡效果 */
+  --transition: all 0.3s ease;
+}
+
+/* 深色模式变量 - 优化配色 */
+.dark {
+  /* 背景色 - 使用深蓝灰色调 */
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #334155;
+  --bg-sidebar: #1e293b;
+  --bg-header: #1e293b;
+  --bg-card: #1e293b;
+  --bg-card-header: #334155;
+
+  /* 文字颜色 - 提高对比度 */
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-tertiary: #94a3b8;
+  --sidebar-text: #f1f5f9;
+
+  /* 边框颜色 */
+  --border-color: #475569;
+
+  /* 主题色 - 更鲜艳的蓝色 */
+  --primary-color: #60a5fa;
+  --primary-hover: #93c5fd;
+
+  /* 功能色 - 优化饱和度 */
+  --success-color: #4ade80;
+  --warning-color: #fbbf24;
+  --danger-color: #f87171;
+  --info-color: #94a3b8;
+}
+
+/* 全局样式 */
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
